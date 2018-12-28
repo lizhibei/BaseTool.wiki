@@ -1,5 +1,6 @@
  ## 模块功能
-  [BottomNavigationBar 底部导航栏](sss)
+  [BottomNavigationBar 底部导航栏](sss) &ensp;  &ensp;
+  [BannerLayout 轮播图](dd)
  ## 工具类
 [ScreenUtil 屏幕工具类](https://github.com/lizhibei/BaseTool/wiki/ScreenUitl) &ensp;  &ensp;
 [CameraTool 相机工具类](https://github.com/lizhibei/BaseTool/wiki/CameraTool)&ensp;  &ensp;
