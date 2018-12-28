@@ -1,8 +1,9 @@
  ## 模块功能
   [BottomNavigationBar 底部导航栏](sss)
  ## 工具类
-[ScreenUtil 屏幕工具类](https://github.com/lizhibei/BaseTool/wiki/ScreenUitl) &ensp; 
-[CameraTool 相机工具类](https://github.com/lizhibei/BaseTool/wiki/CameraTool)&ensp; 
-[ImageProgressTool 图片操作工具](ddd)
+[ScreenUtil 屏幕工具类](https://github.com/lizhibei/BaseTool/wiki/ScreenUitl) &ensp;  &ensp;
+[CameraTool 相机工具类](https://github.com/lizhibei/BaseTool/wiki/CameraTool)&ensp;  &ensp;
+[ImageProgressTool 图片操作工具](ddd)&ensp;  &ensp;
+[HtmlSpanned 解析Html](ddd)
 ## 自定义视图
 
