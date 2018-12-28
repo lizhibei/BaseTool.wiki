@@ -11,4 +11,5 @@
 [LocalDataUitlTool 获取本地数据](https://github.com/lizhibei/BaseTool/wiki/LocalDataUitlTool)&ensp;  &ensp;<br/>
 [FileUtil 文件工具类](https://github.com/lizhibei/BaseTool/wiki/FileUtil)&ensp;  &ensp;
 ## 自定义视图
+[PhotoView 缩放移动图片](ddd)
 
