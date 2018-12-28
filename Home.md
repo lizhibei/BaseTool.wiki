@@ -5,6 +5,7 @@
 [CameraTool 相机工具类](https://github.com/lizhibei/BaseTool/wiki/CameraTool)&ensp;  &ensp;
 [ImageProgressTool 图片操作工具](https://github.com/lizhibei/BaseTool/wiki/ImageProgressTool)&ensp;  &ensp;
 [HtmlSpanned 解析Html](https://github.com/lizhibei/BaseTool/wiki/HtmlSpanned)&ensp;  &ensp;
-[UnitConversionTool 单位换算](https://github.com/lizhibei/BaseTool/wiki/UnitConversionTool)
+[UnitConversionTool 单位换算](https://github.com/lizhibei/BaseTool/wiki/UnitConversionTool)&ensp;  &ensp;
+[LocalDataUitlTool 获取本地数据](ddd)
 ## 自定义视图
 
