@@ -43,3 +43,11 @@ LocalDataUitlTool localDataUitlTool=LocalDataUitlTool.getInstance(context);
  */
  public String[] getImagesArray(String parentPath)
 ````
+    /**
+     * 读取Assets文件夹下面的文件
+     * @param context
+     * @param fileName
+     * @return
+     */
+    public String readAssets(Context context,String fileName)
+````
