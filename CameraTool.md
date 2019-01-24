@@ -31,7 +31,7 @@
      * @param flag requestCode
      * @return
      */
-    public static String takeVideo(Activity activity,int flag)
+   public  String takeVideo(Activity activity,int flag,PermissionFailListener listener)
 
     /**
      * 拍照
@@ -39,5 +39,5 @@
      * @param flag requestCode
      * @return
      */
-    public static String takePicture(final Activity activity, final int flag)
+    public  String takePicture(final Activity activity, final int flag,PermissionFailListener listener)
 ```
