@@ -12,5 +12,5 @@
         cus:countDownFormat="%ds"   //倒计时中 按钮显示格式
         cus:countDownInterval="1000" />  //倒计时的时间间隔
 ````
- cd_button.setOnClickListener(this);  设置按钮的点击事件
+ cd_button.setOnClickListener(this);  设置按钮的点击事件  <br/>
  cd_button.removeCountDown();移除倒计时
