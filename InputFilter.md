@@ -10,3 +10,4 @@ CapitalInputFilter  filter=new CapitalInputFilter();<br/>
 DecimalNumberInputFilter filter=new DecimalNumberInputFilter(8);<br/>
 限制输入长度过滤器<br/>
  LengthFilter filter=new LengthFilter(5);<br/>
+限制最大最小值过滤器
