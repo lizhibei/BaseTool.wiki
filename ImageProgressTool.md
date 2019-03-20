@@ -16,9 +16,10 @@
     /**
      * 质量压缩Bitmap返回字节数组
      * @param bitmap
+     * @param maxOptions 图片大小缩放到小于maxOptions
      * @return
      */
-    public static byte[] compressImage2byte(Bitmap bitmap)
+    public static byte[] compressImage2byte(Bitmap bitmap,int maxOptions)
 ````
     /**
      * 对Bitmap质量压缩
