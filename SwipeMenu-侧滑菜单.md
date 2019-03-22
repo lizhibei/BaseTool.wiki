@@ -43,7 +43,12 @@
             // 2. 指定具体的高，比如80;
             // 3. WRAP_CONTENT，自身高度，不推荐;
             int height=ViewGroup.LayoutParams.MATCH_PARENT;
+            
+            //如果需要设置菜单为竖向排列，则可以这样设置，默认是水平方向排列
+            leftMenu.setOrientation(SwipeMenu.VERTICAL);
+            rightMenu.setOrientation(SwipeMenu.VERTICAL);
 
+            //在这里可以根据ViewType或者其他方式设置每个item的侧滑菜单的样式
             // 添加左侧的，如果不添加，则左侧不会出现菜单。
             SwipeMenuItem addItem=new SwipeMenuItem(mContext)
                     .setBackground(R.drawable.selector_green)
