@@ -130,3 +130,87 @@ gridview拖拽和侧滑删除监听
         }
     };
 ````
+自定义拖拽和侧滑删除规则
+````
+        // 自定义拖拽控制参数。
+        mRecyclerView.setOnItemMovementListener(mItemMovementListener);
+    /**
+     * Item移动参数回调监听，这里自定义Item怎样移动。
+     */
+    private OnItemMovementListener mItemMovementListener = new OnItemMovementListener() {
+        @Override
+        public int onDragFlags(RecyclerView recyclerView, RecyclerView.ViewHolder targetViewHolder) {
+            int adapterPosition = targetViewHolder.getAdapterPosition();
+            if (adapterPosition == 0) { // 这里让HeaderView不能拖拽。
+                return OnItemMovementListener.INVALID;// 返回无效的方向。
+            }
+
+            // 真实的Position：通过ViewHolder拿到的position都需要减掉HeadView的数量。
+            int position = adapterPosition - mRecyclerView.getHeaderItemCount();
+
+            // 假如让普通Item的第一个不能拖拽。
+            if (position == 0) {
+                return OnItemMovementListener.INVALID;// 返回无效的方向。
+            }
+
+            RecyclerView.LayoutManager layoutManager = recyclerView.getLayoutManager();
+            if (layoutManager instanceof GridLayoutManager) {
+                // Grid可以上下左右拖拽。
+                return OnItemMovementListener.LEFT | OnItemMovementListener.UP | OnItemMovementListener.RIGHT |
+                    OnItemMovementListener.DOWN;
+            } else if (layoutManager instanceof LinearLayoutManager) {
+                LinearLayoutManager linearLayoutManager = (LinearLayoutManager)layoutManager;
+
+                // 横向List只能左右拖拽。
+                if (linearLayoutManager.getOrientation() == LinearLayoutManager.HORIZONTAL) {
+                    return (OnItemMovementListener.LEFT | OnItemMovementListener.RIGHT);
+                }
+                // 竖向List只能上下拖拽。
+                else {
+                    return OnItemMovementListener.UP | OnItemMovementListener.DOWN;
+                }
+            }
+            return OnItemMovementListener.INVALID;// 返回无效的方向。
+        }
+
+        @Override
+        public int onSwipeFlags(RecyclerView recyclerView, RecyclerView.ViewHolder targetViewHolder) {
+            int adapterPosition = targetViewHolder.getAdapterPosition();
+            if (adapterPosition == 0) { // 这里让HeaderView不能侧滑删除。
+                return OnItemMovementListener.INVALID;// 返回无效的方向。
+            }
+
+            // 真实的Position：通过ViewHolder拿到的position都需要减掉HeadView的数量。
+            int position = adapterPosition - mRecyclerView.getHeaderItemCount();
+
+            // 假如让普通Item的第一个不能侧滑删除。
+            if (position == 0) {
+                return OnItemMovementListener.INVALID;// 返回无效的方向。
+            }
+
+            RecyclerView.LayoutManager layoutManager = recyclerView.getLayoutManager();
+            if (layoutManager instanceof GridLayoutManager) {
+                LinearLayoutManager manager = (LinearLayoutManager)layoutManager;
+                // 横向Grid上下侧滑。
+                if (manager.getOrientation() == LinearLayoutManager.HORIZONTAL) {
+                    return ItemTouchHelper.UP | ItemTouchHelper.DOWN;
+                }
+                // 竖向Grid左右侧滑。
+                else {
+                    return ItemTouchHelper.LEFT | ItemTouchHelper.RIGHT;
+                }
+            } else if (layoutManager instanceof LinearLayoutManager) {
+                LinearLayoutManager manager = (LinearLayoutManager)layoutManager;
+                // 横向List上下侧滑。
+                if (manager.getOrientation() == LinearLayoutManager.HORIZONTAL) {
+                    return OnItemMovementListener.UP | OnItemMovementListener.DOWN;
+                }
+                // 竖向List左右侧滑。
+                else {
+                    return OnItemMovementListener.LEFT | OnItemMovementListener.RIGHT;
+                }
+            }
+            return OnItemMovementListener.INVALID;// 其它均返回无效的方向。
+        }
+    };
+````
