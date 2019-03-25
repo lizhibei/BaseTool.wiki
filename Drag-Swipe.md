@@ -93,6 +93,23 @@ gridview拖拽和侧滑删除监听
         };
     }
 ````
+如果需要设置某个按钮触摸就开始拖拽
+````
+  //设置触摸监听
+  itemView.findViewById(R.id.iv_touch).setOnTouchListener(this);
+ @Override
+        public boolean onTouch(View v, MotionEvent event) {
+            int action = event.getAction();
+            switch (action) {
+                case MotionEvent.ACTION_DOWN: {
+                    //触摸监听中调用开始拖拽
+                    mMenuRecyclerView.startDrag(this);
+                    break;
+                }
+            }
+            return false;
+        }
+````
 手指状态发生变化监听
 ````
     /**
