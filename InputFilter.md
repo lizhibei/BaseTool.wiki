@@ -11,3 +11,12 @@ DecimalNumberInputFilter filter=new DecimalNumberInputFilter(8);<br/>
 限制输入长度过滤器<br/>
  LengthFilter filter=new LengthFilter(5);<br/>
 限制最大最小值过滤器
+````
+    /**
+     *
+     * @param context
+     * @param min  最小值
+     * @param max  最大值
+     */
+NumberLimitInputFilter filter=new NumberLimitInputFilter(context,0,100);
+````
