@@ -4,6 +4,7 @@
   [AndSelectImage图片视频选择器](https://github.com/lizhibei/BaseTool/wiki/AndSelectImage)&ensp;  &ensp;<br/>
 [AndroidScreenAdaptation 屏幕适配](https://github.com/lizhibei/BaseTool/wiki/AndroidScreenAdaptation)&ensp;  &ensp;
 [AndPermission 动态获取权限](https://github.com/lizhibei/BaseTool/wiki/AndPermission)&ensp;  &ensp;
+[Zxing(二维码）](https://github.com/lizhibei/BaseTool/wiki/%E4%BA%8C%E7%BB%B4%E7%A0%81)&ensp;  &ensp; <br/>
  ## 工具类
 [ScreenUtil 屏幕工具类](https://github.com/lizhibei/BaseTool/wiki/ScreenUitl) &ensp;  &ensp;
 [CameraTool 相机工具类](https://github.com/lizhibei/BaseTool/wiki/CameraTool)&ensp;  &ensp;
