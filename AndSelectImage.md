@@ -7,6 +7,10 @@
                         .withType(AndSelectImage.TYPE_IMAGE) 
                         //如果是选择视频可以设置选中视频的最大容量 如35最大值为35M
                         .withVideoMax(35)
+                        //列数
+                        .withColumnNumber(4)
+                        //是否显示拍摄照片或者拍摄视频
+                        .withTakePhoto(false)
                         .start();
 ````
 1. 回调
