@@ -7,3 +7,5 @@
 [自定义加载更多](https://github.com/lizhibei/BaseTool/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%A0%E8%BD%BD%E6%9B%B4%E5%A4%9A)
 
 [万能适配器](https://github.com/lizhibei/BaseTool/wiki/RecyclerView%E7%9A%84%E4%B8%87%E8%83%BD%E9%80%82%E9%85%8D%E5%99%A8)
+
+[实现探探主页效果](https://github.com/lizhibei/BaseTool/wiki/%E6%8E%A2%E6%8E%A2%E4%B8%BB%E9%A1%B5)
