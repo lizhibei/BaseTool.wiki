@@ -4,5 +4,5 @@
 
 [默认下拉刷新加载更多](https://github.com/lizhibei/BaseTool/wiki/%E9%BB%98%E8%AE%A4%E4%B8%8B%E6%8B%89%E5%88%B7%E6%96%B0%E5%8A%A0%E8%BD%BD%E6%9B%B4%E5%A4%9A)
 
-[自定义加载更多](https://github.com/lizhibei/BaseTool/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%A0%E8%BD%BD%E6%9B%B4%E5%A4%9A)
-[万能适配器](aaa)
+[自定义加载更多](https://github.com/lizhibei/BaseTool/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%A0%E8%BD%BD%E6%9B%B4%E5%A4%9A)<br/>
+[万能适配器](https://github.com/lizhibei/BaseTool/wiki/RecyclerView%E7%9A%84%E4%B8%87%E8%83%BD%E9%80%82%E9%85%8D%E5%99%A8)
