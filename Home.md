@@ -19,6 +19,7 @@
 [StringTool 字符串工具类](https://github.com/lizhibei/BaseTool/wiki/StringTool)&ensp;  &ensp;
 [InputFilter 输入过滤器](https://github.com/lizhibei/BaseTool/wiki/InputFilter)&ensp;  &ensp;
 [NumberTool 四舍五入](https://github.com/lizhibei/BaseTool/wiki/NumberTool)&ensp;  &ensp;<br/>
+[SoftInputTool](https://github.com/lizhibei/BaseTool/wiki/SoftInputTool)
 ## 自定义视图
 [PhotoView 缩放移动图片](https://github.com/lizhibei/BaseTool/wiki/PhotoView)&ensp;  &ensp;
 [TreeListView 树形列表](https://github.com/lizhibei/BaseTool/wiki/TreeListView)&ensp;  &ensp;
